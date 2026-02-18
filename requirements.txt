@@ -1,0 +1,17 @@
+# Core Data Science
+numpy>=1.23.0
+pandas>=1.5.0
+
+# Machine Learning
+scikit-learn>=1.2.0
+
+# Visualization
+matplotlib>=3.6.0
+seaborn>=0.12.0
+
+# Jupyter
+jupyter>=1.0.0
+ipykernel>=6.19.0
+
+# Utilities (optional)
+joblib>=1.2.0  # For saving models
